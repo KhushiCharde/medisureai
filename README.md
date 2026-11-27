@@ -5,6 +5,8 @@
 
 ---
 
+### Live Demo: https://scintillating-manatee-8af5c1.netlify.app/
+
 ## 📌 Project Overview
 
 Healthcare information can often be difficult to understand, access, and manage. MediSure AI aims to address this challenge by combining software development and Artificial Intelligence to create a user-friendly healthcare assistance platform.
